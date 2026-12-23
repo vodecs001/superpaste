@@ -20,8 +20,8 @@ A quick-phrase pasting tool for Windows: double-tap Ctrl to summon the popup, pi
 ## Install & Run
 
 - Requirements: Windows 10 / 11 (x64). No .NET installation needed — the runtime is bundled
-- **Installer**: run `超级粘贴-9.1.6-Setup.exe` and follow the wizard; auto-start with Windows is available in Settings
-- **Portable**: just run `超级粘贴-9.1.6-便携版.exe`
+- **Installer**: run `超级粘贴-9.1.7-Setup.exe` and follow the wizard; auto-start with Windows is available in Settings
+- **Portable**: just run `超级粘贴-9.1.7-便携版.exe`
 - The app lives in the system tray. Double-click the tray icon for the main window; right-click for the menu
 - Data is stored in `%APPDATA%\Paste\` (`data.json` / `settings.json` / `images\`) and is not removed on uninstall
 
@@ -40,7 +40,7 @@ Disable "auto paste on select" in Settings if you prefer to paste manually.
 
 - Main window (double-click tray icon) → "＋ New": type text, paste or drop images in the body, with memo, hotkey and group
 - **Double-click an entry or right-click "Edit phrase"** to edit in a separate window; right-click also offers copy and delete
-- Select entries to **move up/down**; groups can be created, renamed, deleted and reordered
+- **Drag and drop** entries to reorder (or use Move Up/Down), and drag phrases onto groups on the left; groups can be created, renamed, deleted and dragged to reorder
 
 ### Mixed Text+Image Phrases
 
@@ -85,4 +85,4 @@ Released binaries are protected with code obfuscation (identifier renaming), ant
 
 ---
 
-Author: 言修
+Author: 梦歌
